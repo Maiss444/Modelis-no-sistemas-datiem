@@ -1,0 +1,12 @@
+Datu kopas nosaukums: Computer Hardware
+Autors: Jacob Feldmesser
+Avots: UCI Machine Learning Repository
+Oficiālā datu kopas lapa: https://archive.ics.uci.edu/dataset/29/computer+hardware
+Oriģinālā faila nosaukums: machine.data
+Tiešā UCI faila adrese (CSV saturs bez kolonnu virsrakstiem):
+https://archive.ics.uci.edu/ml/machine-learning-databases/cpu-performance/machine.data
+Lejupielādes/piefiksēšanas datums: 2026-11-15
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+DOI: https://doi.org/10.24432/C5830D
+
+Piezīme: UCI machine.data fails ir komatu atdalīts teksts, bet tam nav pirmās rindas ar kolonnu nosaukumiem. Kolonnu shēma ir dokumentēta UCI datu kopas lapā. Oriģinālais fails projektā tiek glabāts nemainīts; tīrīšana notiek tikai ar tirisana.py.
