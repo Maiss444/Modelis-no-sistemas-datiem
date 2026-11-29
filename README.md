@@ -5,8 +5,8 @@
 ## Mapju struktūra
 
 ```text
-computer_hardware_uci/
-├── dati/
+
+ dati/
 │   ├── machine.data
 │   └── AVOTS.txt
 ├── tirisana.py
